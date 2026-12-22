@@ -19,7 +19,7 @@ Na kanale YouTube pokazuję instalacje dystrybucji (Mint, Arch, Gentoo, CachyOS,
 
 ## 🛠️ Na co dzień
 
-`Linux Mint` `Arch` `Gentoo` `CachyOS` `Bazzite` `Debian` `Ubuntu Server` `Raspberry Pi` `Bash`
+`Linux Mint` `Arch` `Gentoo` `CachyOS` `Bazzite` `Fedora` `Debian` `Ubuntu Server` `Raspberry Pi` `Bash`
 
 ---
 
