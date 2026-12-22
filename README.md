@@ -1,16 +1,26 @@
-## Hi there 👋
+# Cześć, tu Swój Linux 🐧
 
-<!--
-**swojlinux/swojlinux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pomagam przesiąść się z Windowsa na Linuksa. Za darmo, po polsku i krok po kroku.
 
-Here are some ideas to get you started:
+Na kanale YouTube pokazuję instalacje dystrybucji (Mint, Arch, Gentoo, CachyOS, Bazzite), terminal bez strachu, menedżery pakietów i serię **Filozofia Uniksa**. Na Discordzie pomagamy sobie nawzajem, gdy coś nie działa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Gdzie mnie znajdziesz
+
+- 📺 YouTube - https://www.youtube.com/@swojlinux
+- 💬 Discord - https://discord.gg/PGePrg4vP8
+- 🌐 Strona - https://swoj-linux.pl
+- 👍 Facebook - https://www.facebook.com/profile.php?id=61593846523910
+
+## 📂 Co tu znajdziesz
+
+- ściągi z komendami do filmów
+- skrypty i pliki konfiguracyjne pokazywane na kanale
+- materiały pomocnicze dla osób zaczynających z Linuksem
+
+## 🛠️ Na co dzień
+
+`Linux Mint` `Arch` `Gentoo` `CachyOS` `Bazzite` `Debian` `Ubuntu Server` `Raspberry Pi` `Bash`
+
+---
+
+> Masz pytanie o Linuksa? Wpadnij na [Discorda](https://discord.gg/PGePrg4vP8). Nie ma głupich pytań 💚
